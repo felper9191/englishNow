@@ -1,12 +1,11 @@
-import { useState } from 'react'
-import './App.css'
+import { BrowserRouter } from 'react-router-dom'
+import AppRoutes from './routes/AppRoutes'
 
 function App() {
-
   return (
-    <>
-      <h1>Plataforma de inglês</h1>
-    </>
+    <BrowserRouter>
+      <AppRoutes />
+    </BrowserRouter>
   )
 }
 
