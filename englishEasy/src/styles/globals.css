@@ -70,3 +70,54 @@ img {
   display: block;
   max-width: 100%;
 }
+
+
+/* Layout principal */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 20px 5%;
+  background-color: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+}
+
+header h1 {
+  color: var(--color-primary);
+  font-size: 1.5rem;
+}
+
+header nav {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+header nav a {
+  color: var(--color-text-muted);
+  transition: color 0.2s ease;
+}
+
+header nav a:hover {
+  color: var(--color-primary);
+}
+
+main {
+  width: min(100% - 40px, var(--container-width));
+  margin-inline: auto;
+  padding-block: 32px;
+}
+
+@media (max-width: 480px) {
+  header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  header nav {
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+}
