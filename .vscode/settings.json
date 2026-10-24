@@ -1,4 +1,5 @@
 {
     "editor.wordWrap": "on",
-    "terminal.integrated.tabs.title": ""
+    "terminal.integrated.tabs.title": "",
+    "livePreview.defaultPreviewPath": "/englishEasy/index.html"
 }
