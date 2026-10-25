@@ -2,5 +2,12 @@
     "editor.wordWrap": "on",
     "terminal.integrated.tabs.title": "",
     "livePreview.defaultPreviewPath": "/englishEasy/index.html",
-    "terminal.integrated.cwd": "${workspaceFolder}/englishEasy"
+    "terminal.integrated.cwd": "${workspaceFolder}/englishEasy",
+    "remote.autoForwardPorts": true,
+    "remote.portsAttributes": {
+        "5173": {
+            "label": "Vite (englishEasy)",
+            "onAutoForward": "openBrowser"
+        }
+    }
 }
