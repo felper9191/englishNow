@@ -4,6 +4,6 @@
     "livePreview.defaultPreviewPath": "/englishEasy/index.html",
     "livePreview.defaultPreviewPort": 5173,
     "livePreview.defaultPreviewBrowser": "chrome",
-    "terminal.integrated.cwd": "${englishNow}/englishEasy",
+    "terminal.integrated.cwd": "englishEasy",
 
 }
