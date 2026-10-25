@@ -2,5 +2,5 @@
     "editor.wordWrap": "on",
     "terminal.integrated.tabs.title": "",
     "livePreview.defaultPreviewPath": "/englishEasy/index.html",
-    "terminal.integrated.cwd": "englishEasy"
+    "terminal.integrated.cwd": "${workspaceFolder}/englishEasy"
 }
