@@ -2,8 +2,5 @@
     "editor.wordWrap": "on",
     "terminal.integrated.tabs.title": "",
     "livePreview.defaultPreviewPath": "/englishEasy/index.html",
-    "livePreview.defaultPreviewPort": 5173,
-    "livePreview.defaultPreviewBrowser": "chrome",
-    "terminal.integrated.cwd": "englishEasy",
-
+    "terminal.integrated.cwd": "englishEasy"
 }
