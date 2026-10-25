@@ -1,7 +1,7 @@
 {
     "editor.wordWrap": "on",
     "terminal.integrated.tabs.title": "",
-    "livePreview.defaultPreviewPath": "/englishEasy/index.html",
+    "livePreview.defaultPreviewPath": "${workspaceFolder}/englishEasy/index.html",
     "terminal.integrated.cwd": "${workspaceFolder}/englishEasy",
     "remote.autoForwardPorts": true,
     "remote.portsAttributes": {
