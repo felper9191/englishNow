@@ -107,7 +107,7 @@ function Home() {
 
       <section className="learning-cta">
         <div>
-          <span className="section-label">COMECE AGORA</span>
+          <span className="section-label">COMECE AGORA!</span>
           <h2>O próximo passo começa com uma aula.</h2>
           <p>
             Explore os conteúdos disponíveis e descubra o que você
