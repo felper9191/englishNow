@@ -1,0 +1,127 @@
+.lesson-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  padding-block: 24px 48px;
+}
+
+.back-link {
+  align-self: flex-start;
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+.lesson-detail-header {
+  padding: 40px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+}
+
+.lesson-category {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: #f0edff;
+  color: var(--color-primary);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.lesson-detail-header h1 {
+  margin-top: 20px;
+  color: #252044;
+  font-size: clamp(2rem, 5vw, 3rem);
+  line-height: 1.2;
+}
+
+.lesson-detail-description {
+  max-width: 700px;
+  margin-top: 16px;
+  color: var(--color-text-muted);
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+.lesson-detail-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  margin-top: 24px;
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+}
+
+.lesson-content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.lesson-content h2 {
+  color: #252044;
+  font-size: 1.5rem;
+}
+
+.lesson-content > p {
+  max-width: 750px;
+  color: var(--color-text-muted);
+  line-height: 1.8;
+}
+
+.lesson-content-placeholder {
+  margin-top: 8px;
+  padding: 28px;
+  border: 1px dashed var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+}
+
+.lesson-content-placeholder h3 {
+  color: #252044;
+  font-size: 1.1rem;
+}
+
+.lesson-content-placeholder p {
+  margin-top: 10px;
+  color: var(--color-text-muted);
+  line-height: 1.7;
+}
+
+.lesson-not-found {
+  padding: 48px 24px;
+  text-align: center;
+}
+
+.lesson-not-found h1 {
+  color: #252044;
+}
+
+.lesson-not-found p {
+  margin-block: 12px 20px;
+  color: var(--color-text-muted);
+}
+
+.lesson-not-found a {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .lesson-detail-header {
+    padding: 24px;
+  }
+
+  .lesson-detail-meta {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .lesson-content-placeholder {
+    padding: 20px;
+  }
+}
