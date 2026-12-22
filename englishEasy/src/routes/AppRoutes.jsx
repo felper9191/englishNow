@@ -5,6 +5,7 @@ import Home from '../pages/Home'
 import Lessons from '../pages/Lessons'
 import Dashboard from '../pages/Dashboard'
 import NotFound from '../pages/NotFound'
+import LessonDetail from '../pages/LessonDetail'
 
 function AppRoutes() {
   return (
@@ -12,6 +13,7 @@ function AppRoutes() {
       <Route element={<MainLayout />}>
         <Route path="/" element={<Home />} />
         <Route path="/lessons" element={<Lessons />} />
+        <Route path="/lessons/:id" element={<LessonDetail />} />
         <Route path="/dashboard" element={<Dashboard />} />
       </Route>
 
