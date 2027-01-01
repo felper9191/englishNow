@@ -23,7 +23,7 @@ function Lessons() {
   return (
     <div className="lessons-page">
       <section className="lessons-intro">
-        <span className="section-label">CATÁLOGO DE APRENDIZAGEM</span>
+        <span className="section-label">CATÁLOGO DE APRENDIZAGuEM</span>
         <h1>Encontre sua próxima aula.</h1>
         <p>
           Explore os conteúdos, escolha seu nível e estude
